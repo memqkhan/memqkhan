@@ -1,16 +1,14 @@
-## Hi there 👋
+# Muhammad Qasim Khan
 
-<!--
-**memqkhan/memqkhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent e-commerce developer in Karachi, Pakistan.
 
-Here are some ideas to get you started:
+I build and maintain online stores and the systems around them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Work
+- Shopify and Shopify Plus development
+- Magento development
+- WooCommerce development
+- Custom PHP, including version upgrades and hosting compatibility
+- Migrations and API integrations
+
+Website: [mqasimk.com](https://mqasimk.com/)
